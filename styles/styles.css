@@ -432,3 +432,17 @@ td {
               width: 45%;
        }
 }
+
+/* Countdown timer */
+#countdown {
+       color: white;
+       text-align: center;
+       padding: 20px;
+       margin: 20px auto;
+       max-width: 600px;
+}
+
+#timer {
+       color: #87c7ff;
+       font-size: 28px;
+}

@@ -379,6 +379,8 @@ td {
        /* Tablet Contact Page */
        .contact-image {
               width: 45%;
+              height: 400px;
+              object-fit: cover;
        }
 }
 
@@ -430,6 +432,8 @@ td {
        /* Desktop Contact Page */
        .contact-image {
               width: 45%;
+              height: 500px;
+              object-fit: cover;
        }
 }
 
@@ -445,4 +449,21 @@ td {
 #timer {
        color: #87c7ff;
        font-size: 28px;
+}
+
+#map {
+       width: 100%;
+       max-width: 800px;
+       height: 350px;
+       border: 2px solid #93C5FD;
+       border-radius: 4px;
+       margin: 20px auto;
+       box-sizing: border-box;
+}
+
+/* Tablet Contact Page */
+.contact-image {
+       width: 45%;
+       height: 400px;
+       object-fit: cover;
 }

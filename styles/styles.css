@@ -460,10 +460,3 @@ td {
        margin: 20px auto;
        box-sizing: border-box;
 }
-
-/* Tablet Contact Page */
-.contact-image {
-       width: 45%;
-       height: 400px;
-       object-fit: cover;
-}
